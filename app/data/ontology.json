@@ -1,0 +1,17 @@
+{
+  "Brain": {
+    "Cortex": {
+      "Prefrontal Cortex": ["PFC", "Frontal Lobe"],
+      "Visual Cortex": ["V1", "V2", "Visual Area"],
+      "Motor Cortex": ["M1", "Motor Area"]
+    },
+    "Subcortex": {
+      "Striatum": ["Caudate", "Putamen"],
+      "Hippocampus": ["CA1", "CA3"]
+    },
+    "Neurons": {
+        "Interneurons": ["IN"],
+        "Serotonergic": ["5-HT"]
+    }
+  }
+}
